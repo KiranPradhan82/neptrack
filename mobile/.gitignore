@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# React Native
+.buckconfig
+
+# Build
+android/app/build/
+android/build/
+ios/build/
+ios/Pods/
+
+# Environment
+.env
+.env.local
+
+# Bundler
+*.hprof
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+__pycache__/
+*.pyc
+
+# Misc
+*.jks
+*.keystore
+!debug.keystore
